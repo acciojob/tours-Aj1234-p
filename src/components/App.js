@@ -64,10 +64,10 @@ function App() {
    return(
     <>
       <div id="main">
-        {/* {
-          isLoading && 
+        {
+          isLoading && tourList.length===0 && 
           <Loading />
-        } */}
+        }
 
         {
           <div style={{display: !openMyTour ? 'block':'none'}}>
@@ -86,7 +86,9 @@ function App() {
              onClick={handleRefreshTour}>Refresh</button>
           </div>
            : 
-             <Tours key="tours" tourList={tourList} handleRemoveTour={handleRemoveTour}/>
+           <>
+           { <Tours key="tours" tourList={tourList} handleRemoveTour={handleRemoveTour}/> }
+           </>
         }            
 
       </div>
