@@ -65,7 +65,7 @@ function App() {
     <>
       <div id="main">
         {
-          isLoading && tourList.length===0 && 
+          isLoading  && 
           <Loading />
         }
 
